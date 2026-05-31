@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rezervări – La Koga</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo">La Koga</div>
+    <ul>
+      <li><a href="index.html">Acasă</a></li>
+      <li><a href="meniu.html">Meniu</a></li>
+      <li><a href="rezervare.html" class="activ">Rezervări</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div style="background:linear-gradient(rgba(26,74,107,.75),rgba(26,74,107,.75)),
+            url('https://placehold.co/1200x300/1a4a6b/f5e6c8?text=Rezervati+la+Koga') center/cover;
+            padding:70px 20px;text-align:center;color:#fff;">
+  <h1 style="font-family:'Cinzel',serif;font-size:2.6rem;color:var(--nisip);">Rezervați o Masă</h1>
+  <p style="margin-top:10px;opacity:.85;">Asigurați-vă locul la cel mai bun pește din Dobrogea</p>
+</div>
+
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1.4fr;gap:44px;align-items:start;">
+
+      <div>
+        <div class="card" style="text-align:left;margin-bottom:20px;">
+          <h3 style="font-family:'Cinzel',serif;color:var(--albastru);margin-bottom:14px;">🕐 Program</h3>
+          <ul class="prog-list">
+            <li>Luni – Vineri <span>11:00 – 23:00</span></li>
+            <li>Sâmbătă <span>10:00 – 24:00</span></li>
+            <li>Duminică <span>10:00 – 22:00</span></li>
+          </ul>
+        </div>
+        <div class="card" style="text-align:left;">
+          <p><strong>📞 Rezervare telefonică:</strong></p>
+          <p style="font-size:1.3rem;color:var(--albastru);font-weight:700;margin-top:8px;">0241 123 456</p>
+          <p style="margin-top:12px;font-size:.92rem;"><strong>📍 Adresă:</strong><br>Bd. Mamaia 67, Tulcea</p>
+        </div>
+      </div>
+
+      <div class="form-box">
+        <h2>Rezervare Online</h2>
+        <form action="php/rezervare.php" method="POST" id="formRez" novalidate>
+
+          <div class="rand2">
+            <div class="grup">
+              <label for="nume">Nume complet *</label>
+              <input type="text" id="nume" name="nume" placeholder="Ion Popescu" required>
+              <div class="err" id="err-nume">Introduceți numele.</div>
+            </div>
+            <div class="grup">
+              <label for="telefon">Telefon *</label>
+              <input type="tel" id="telefon" name="telefon" placeholder="07xx xxx xxx" required>
+              <div class="err" id="err-tel">Număr invalid.</div>
+            </div>
+          </div>
+
+          <div class="grup">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="email@exemplu.ro">
+            <div class="err" id="err-email">Email invalid.</div>
+          </div>
+
+          <div class="rand2">
+            <div class="grup">
+              <label for="data">Data *</label>
+              <input type="date" id="data" name="data" required>
+              <div class="err" id="err-data">Dată invalidă.</div>
+            </div>
+            <div class="grup">
+              <label for="ora">Ora *</label>
+              <select id="ora" name="ora" required>
+                <option value="">— Selectați —</option>
+                <option>11:00</option><option>12:00</option><option>13:00</option>
+                <option>14:00</option><option>15:00</option><option>18:00</option>
+                <option>19:00</option><option>20:00</option><option>21:00</option>
+              </select>
+              <div class="err" id="err-ora">Selectați ora.</div>
+            </div>
+          </div>
+
+          <div class="rand2">
+            <div class="grup">
+              <label for="persoane">Persoane *</label>
+              <select id="persoane" name="persoane" required>
+                <option value="">— Selectați —</option>
+                <option>1</option><option>2</option><option>3</option>
+                <option>4</option><option>5</option><option>6</option>
+                <option value="7-10">7-10</option><option value="10+">Peste 10</option>
+              </select>
+              <div class="err" id="err-pers">Selectați numărul.</div>
+            </div>
+            <div class="grup">
+              <label for="zona">Zona preferată</label>
+              <select id="zona" name="zona">
+                <option value="orice">Orice zonă</option>
+                <option value="interior">Sală Interior</option>
+                <option value="terasa">Terasă Mare</option>
+                <option value="privat">Salon Privat</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grup">
+            <label for="mentiuni">Mențiuni</label>
+            <textarea id="mentiuni" name="mentiuni" rows="3"
+                      placeholder="Alergii, ocazie specială, preferințe..."></textarea>
+          </div>
+
+          <button type="submit" class="btn" style="width:100%;font-size:1rem;padding:14px;background:var(--albastru);color:var(--nisip);">
+            ✅ Trimite Rezervarea
+          </button>
+
+          <div class="succes-msg" id="suc-rez">
+            🎉 Rezervare trimisă! Vă vom contacta pentru confirmare.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

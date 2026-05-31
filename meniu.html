@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meniu – La Koga</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo">La Koga</div>
+    <ul>
+      <li><a href="index.html">Acasă</a></li>
+      <li><a href="meniu.html" class="activ">Meniu</a></li>
+      <li><a href="rezervare.html">Rezervări</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div style="background:linear-gradient(rgba(26,74,107,.75),rgba(26,74,107,.75)),
+            url('https://placehold.co/1200x300/1a4a6b/f5e6c8?text=Meniu+La+Koga') center/cover;
+            padding:70px 20px;text-align:center;color:#fff;">
+  <h1 style="font-family:'Cinzel',serif;font-size:2.6rem;color:var(--nisip);">Meniul Nostru</h1>
+  <p style="margin-top:10px;opacity:.85;">Preparate dobrogene din pește proaspăt și ingrediente locale</p>
+</div>
+
+<section>
+  <div class="container">
+
+    <div class="filtre">
+      <button class="activ" onclick="filtreaza('toate', this)">🍽️ Toate</button>
+      <button onclick="filtreaza('supe', this)">🍲 Supe & Ciorbe</button>
+      <button onclick="filtreaza('peste', this)">🐟 Pește</button>
+      <button onclick="filtreaza('garnituri', this)">🥗 Garnituri</button>
+      <button onclick="filtreaza('deserturi', this)">🍮 Deserturi</button>
+      <button onclick="filtreaza('bauturi', this)">🍷 Băuturi</button>
+    </div>
+
+    <table class="tabel" id="tabel">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Preparat</th>
+          <th>Descriere</th>
+          <th>Gramaj</th>
+          <th>Preț</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-cat="supe">
+          <td>1</td><td>Storceag</td>
+          <td>Cu legume de sezon, leuștean și borș natural</td>
+          <td>400 ml</td><td class="pret">24 lei</td>
+        </tr>
+        <tr data-cat="supe">
+          <td>2</td><td>Supă de știucă</td>
+          <td>Știucă proaspătă, morcovi, pătrunjel</td>
+          <td>400 ml</td><td class="pret">22 lei</td>
+        </tr>
+        <tr data-cat="peste">
+          <td>3</td><td>Saramură de crap</td>
+          <td>Crap proaspăt din Dunăre, ardei iute, usturoi</td>
+          <td>500 g</td><td class="pret">68 lei</td>
+        </tr>
+        <tr data-cat="peste">
+          <td>4</td><td>Scrumbie la grătar</td>
+          <td>Scrumbie de Dunăre cu mămăligă și murături</td>
+          <td>400 g</td><td class="pret">55 lei</td>
+        </tr>
+        <tr data-cat="peste">
+          <td>5</td><td>Calamari prăjiți</td>
+          <td>Cu sos tzatziki și lămâie proaspătă</td>
+          <td>300 g</td><td class="pret">62 lei</td>
+        </tr>
+        <tr data-cat="peste">
+          <td>6</td><td>File de șalău la cuptor</td>
+          <td>Cu legume mediteraneene și unt cu ierburi</td>
+          <td>350 g</td><td class="pret">72 lei</td>
+        </tr>
+        <tr data-cat="garnituri">
+          <td>7</td><td>Mămăligă</td>
+          <td>Mămăligă moale din mălai românesc</td>
+          <td>250 g</td><td class="pret">12 lei</td>
+        </tr>
+        <tr data-cat="garnituri">
+          <td>8</td><td>Salată </td>
+          <td>Roșii, ardei, castraveți, brânză de oaie, măsline</td>
+          <td>250 g</td><td class="pret">22 lei</td>
+        </tr>
+        <tr data-cat="garnituri">
+          <td>9</td><td>Cartofi la cuptor cu rozmarin</td>
+          <td>Cartofi noi cu usturoi și rozmarin</td>
+          <td>200 g</td><td class="pret">16 lei</td>
+        </tr>
+        <tr data-cat="deserturi">
+          <td>10</td><td>Baclavale dobrogene</td>
+          <td>Cu miere de albine și nuci, rețetă tradițională turcă</td>
+          <td>3 buc</td><td class="pret">28 lei</td>
+        </tr>
+        <tr data-cat="deserturi">
+          <td>11</td><td>Kadaif cu nuci</td>
+          <td>Desert specific dobrogean cu sirop și frișcă</td>
+          <td>200 g</td><td class="pret">26 lei</td>
+        </tr>
+        <tr data-cat="bauturi">
+          <td>12</td><td>Vin alb Caii de la letea (carafă)</td>
+          <td>Chardonnay sec, cules manual</td>
+          <td>500 ml</td><td class="pret">38 lei</td>
+        </tr>
+        <tr data-cat="bauturi">
+          <td>13</td><td>Berea Crapului artizanală</td>
+          <td>Bere blondă locală, nepasteurizată</td>
+          <td>500 ml</td><td class="pret">18 lei</td>
+        </tr>
+        <tr data-cat="bauturi">
+          <td>14</td><td>Limonadă cu mentă</td>
+          <td>Lămâie proaspătă, mentă, sirop natural</td>
+          <td>400 ml</td><td class="pret">16 lei</td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+  </div>
+</section>
+
+
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – La Koga</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo">La Koga</div>
+    <ul>
+      <li><a href="index.html">Acasă</a></li>
+      <li><a href="meniu.html">Meniu</a></li>
+      <li><a href="rezervare.html">Rezervări</a></li>
+      <li><a href="contact.html" class="activ">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div style="background:linear-gradient(rgba(26,74,107,.75),rgba(26,74,107,.75)),
+            url('https://placehold.co/1200x300/1a4a6b/f5e6c8?text=Contact+La+Koga') center/cover;
+            padding:70px 20px;text-align:center;color:#fff;">
+  <h1 style="font-family:'Cinzel',serif;font-size:2.6rem;color:var(--nisip);">Contactați-ne</h1>
+  <p style="margin-top:10px;opacity:.85;">Suntem la dispoziția dumneavoastră</p>
+</div>
+
+<section>
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="info-contact">
+        <h3>Informații de Contact</h3>
+
+        <div class="rand-info">
+          <div class="ic">📍</div>
+          <p><strong>Adresă:</strong><br>Bd. Mamaia nr. 67, Tulcea<br>Județul Tulcea, 900001</p>
+        </div>
+        <div class="rand-info">
+          <div class="ic">📞</div>
+          <p><strong>Telefon:</strong><br>
+            <a href="tel:+40241123456" style="color:var(--albastru);font-weight:700;">0241 123 456</a>
+          </p>
+        </div>
+        <div class="rand-info">
+          <div class="ic">✉️</div>
+          <p><strong>Email:</strong><br>
+            <a href="mailto:contact@lakoga.ro" style="color:var(--albastru);">contact@lakoga.ro</a>
+          </p>
+        </div>
+        
+
+        <div class="card" style="text-align:left;margin-top:22px;">
+          <h3 style="font-family:'Cinzel',serif;color:var(--albastru);margin-bottom:12px;">🕐 Program</h3>
+          <ul class="prog-list">
+            <li>Luni – Vineri <span>11:00 – 23:00</span></li>
+            <li>Sâmbătă <span>10:00 – 24:00</span></li>
+            <li>Duminică <span>10:00 – 22:00</span></li>
+          </ul>
+        </div>
+
+        
+      </div>
+
+      <div class="form-box">
+        <h2>Trimiteți un Mesaj</h2>
+        <form action="php/contact.php" method="POST" id="formCont" novalidate>
+
+          <div class="grup">
+            <label for="c-nume">Nume complet *</label>
+            <input type="text" id="c-nume" name="nume" placeholder="Ion Popescu" required>
+            <div class="err" id="err-c-nume">Introduceți numele.</div>
+          </div>
+
+          <div class="grup">
+            <label for="c-email">Email *</label>
+            <input type="email" id="c-email" name="email" placeholder="email@exemplu.ro" required>
+            <div class="err" id="err-c-email">Email invalid.</div>
+          </div>
+
+          <div class="grup">
+            <label for="c-sub">Subiect</label>
+            <select id="c-sub" name="subiect">
+              <option value="general">Întrebare generală</option>
+              <option value="rezervare">Rezervare grup mare</option>
+              <option value="eveniment">Organizare eveniment</option>
+              <option value="feedback">Feedback</option>
+              <option value="altele">Altele</option>
+            </select>
+          </div>
+
+          <div class="grup">
+            <label for="c-mesaj">Mesaj *</label>
+            <textarea id="c-mesaj" name="mesaj" rows="5"
+                      placeholder="Scrieți mesajul aici..." required></textarea>
+            <div class="err" id="err-c-mesaj">Mesajul este prea scurt.</div>
+          </div>
+
+          <p style="font-size:.82rem;color:#888;margin-top:-12px;margin-bottom:18px;">
+            Caractere: <span id="nr-char">0</span> / 500
+          </p>
+
+          <button type="submit" class="btn" style="width:100%;font-size:1rem;padding:14px;background:var(--albastru);color:var(--nisip);">
+            📤 Trimite Mesajul
+          </button>
+
+          <div class="succes-msg" id="suc-cont">
+            ✅ Mesaj trimis! Vă răspundem în cel mai scurt timp.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
